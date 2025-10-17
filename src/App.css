@@ -1,0 +1,121 @@
+#root {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  max-width: 1920px;
+  margin: 0 auto;
+}
+
+.app_section {
+  background: linear-gradient(90deg, #03a061 0%, #0081ec 100%);
+  min-height: 700px;
+  border-radius: 0px 0px 50px 50px;
+}
+.heading_bg{
+  background: linear-gradient(90deg, #03A061 0%, #0081EC 100%);
+  width: fit-content;
+  padding: 5px 20px;
+  border-radius: 51px;
+  color: white;
+}
+.peshawar_heading{
+  background: linear-gradient(90deg, rgba(2, 154, 127, 0.4) -152.37%, rgba(2, 154, 127, 0) 95.75%);
+  width: 731px;
+}
+.text_color{
+  font-weight: bold;
+  background: linear-gradient(90deg, #03A061 0%, #0081EC 100%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Custom Slick Carousel Dots Styling */
+.slick-dots {
+  bottom: -25px !important;
+  display: flex !important;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+}
+
+.slick-dots li {
+  width: 8px !important;
+  height: 8px !important;
+  margin: 0 !important;
+}
+
+.slick-dots li button {
+  width: 8px !important;
+  height: 8px !important;
+  padding: 0 !important;
+}
+
+.slick-dots li button:before {
+  width: 8px !important;
+  height: 8px !important;
+  background-color: #D1D5DB !important;
+  border-radius: 50%;
+  opacity: 1 !important;
+  content: '' !important;
+}
+
+.slick-dots li.slick-active button:before {
+  background: linear-gradient(90deg, #03A061 0%, #0081EC 100%) !important;
+  width: 10px !important;
+  height: 10px !important;
+  opacity: 1 !important;
+}
+
+/* Custom Arrow Styling */
+.slick-prev,
+.slick-next {
+  width: 30px !important;
+  height: 30px !important;
+  z-index: 10;
+  top: auto !important;
+  bottom: -40px !important;
+  transform: none !important;
+}
+
+.slick-prev {
+  left: calc(50% - 120px) !important;
+}
+
+.slick-next {
+  right: calc(50% - 120px) !important;
+}
+
+.slick-prev:before,
+.slick-next:before {
+  font-size: 24px !important;
+  color: #9CA3AF !important;
+  opacity: 1 !important;
+}
+
+.slick-prev:hover:before,
+.slick-next:hover:before {
+  color: #03A061 !important;
+}
+/* e.g., in src/index.css */
+.clip-card { 
+  clip-path: polygon(8% 0, 100% 0, 92% 100%, 0 100%);
+  border-radius: 22px;
+  overflow: hidden;
+}
+
+/* Menu Item Gradient Underline */
+.menu-item::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, rgba(255, 255, 255, 0.5) 0%, rgba(255, 255, 255, 0) 100%);
+}
+
+.menu-item.active::after {
+  background: #FACC15;
+  border-radius: 9999px;
+}
